@@ -5,7 +5,7 @@
 
 - 🤔 Undergraduate student at UTSG (Statistics Specialist & CS Major & Math Minor).
 - 🤩 Currently exploring the mathematical foundations of Reinforcement Learning!
-- 😭 Man, I love probability and statistics. Perhaps that's because life itself is stochastic.
+- 😭 I so love probability and statistics. Perhaps that's because life itself is stochastic.
 
 [![Blog](https://img.shields.io/badge/Blog-Re1nL-8B0000)](https://pitachin.github.io/Re1nL/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Jackson_Lin-0077B5?logo=linkedin)](https://www.linkedin.com/in/jiahao-lin-2956a6384/)
