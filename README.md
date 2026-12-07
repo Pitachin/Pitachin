@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **Pitachin/Pitachin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<img alt="Despite everything, it's still you." src="https://github.com/Pitachin/Pitachin/blob/main/undertale.gif?raw=true" width="100%">
