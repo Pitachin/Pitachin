@@ -13,4 +13,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img alt="Despite everything, it's still you." src="https://github.com/Pitachin/Pitachin/blob/main/undertale.gif?raw=true" width="100%">
+<img alt="Despite everything, it's still you." src="https://github.com/Pitachin/Pitachin/blob/main/undertale.gif?raw=true" width="80%">
